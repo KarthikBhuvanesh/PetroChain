@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.petrochain.app-debug-59:/xml_network_security_config.xml.flat",
+        "source": "com.petrochain.app-main-61:/xml/network_security_config.xml"
+    }
+]
